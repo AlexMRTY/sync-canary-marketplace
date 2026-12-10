@@ -1,0 +1,16 @@
+{
+  "name": "sync-canary",
+  "owner": { "name": "Asif Rezai" },
+  "metadata": { "description": "Test marketplace whose plugin source is a separate public repo." },
+  "plugins": [
+    {
+      "name": "sync-canary",
+      "description": "Test plugin that says which version is installed.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/AlexMRTY/sync-canary.git",
+        "path": "plugins/claude/sync-canary"
+      }
+    }
+  ]
+}
